@@ -1,0 +1,18 @@
+Notre projet permet de faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux.
+
+# Esquisses
+[Page d'accueil](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse1.png) pour la sélection du type de ressource naturelle.
+
+[Carte avec curseur sur le temps](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse2.png) pour suivre l'évolution des quantités d'une ressource.
+
+[Mini-jeu](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse4.png) pour tester les connaissances, démonter des a priori faux.
+
+[Autre visualisation](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse3.png) répétable autant de fois que c'est utile avec les visualisations pertinentes.
+
+# Données
+Disponibles sur les sites :
+- [Site 1](https://ourworldindata.org/)
+- [Site 2](http://www.fao.org/faostat/en/#data)
+
+## Documents
+- [Document de cadrage](./Document-de-cadrage)
