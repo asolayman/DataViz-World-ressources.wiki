@@ -1,13 +1,13 @@
 Notre projet permet de faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux.
 
 # Esquisses
-[Page d'accueil](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse1.png) pour la sélection du type de ressource naturelle.
+[Page d'accueil](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse1.png) pour la sélection du type de ressource naturelle.
 
-[Carte avec curseur sur le temps](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse2.png) pour suivre l'évolution des quantités d'une ressource.
+[Carte avec curseur sur le temps](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse2.png) pour suivre l'évolution des quantités d'une ressource.
 
-[Mini-jeu](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse4.png) pour tester les connaissances, démonter des a priori faux.
+[Mini-jeu](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse4.png) pour tester les connaissances, démonter des a priori faux.
 
-[Autre visualisation](https://forge.univ-lyon1.fr/p1606751/dataviz-world-ressources/-/blob/master/esquisses/esquisse3.png) répétable autant de fois que c'est utile avec les visualisations pertinentes.
+[Autre visualisation](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse3.png) répétable autant de fois que c'est utile avec les visualisations pertinentes.
 
 # Données
 Disponibles sur les sites :
