@@ -14,6 +14,7 @@ Notre projet permet de faire du storytelling avec des slides plus ou moins inter
 Disponibles sur les sites :
 - ~~[Site 1](https://ourworldindata.org/)~~
 - ~~[Site 2](http://www.fao.org/faostat/en/#data)~~
+- [Minerals UK](https://www2.bgs.ac.uk/mineralsuk/statistics/wms.cfc?method=searchWMS)
 
 ## Documents
 - [Document de cadrage](./Document-de-cadrage)
