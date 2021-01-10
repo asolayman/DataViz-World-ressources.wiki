@@ -12,8 +12,8 @@ Notre projet permet de faire du storytelling avec des slides plus ou moins inter
 
 # Données
 Disponibles sur les sites :
-- [Site 1](https://ourworldindata.org/)
-- [Site 2](http://www.fao.org/faostat/en/#data)
+- ~~[Site 1](https://ourworldindata.org/)~~
+- ~~[Site 2](http://www.fao.org/faostat/en/#data)~~
 
 ## Documents
 - [Document de cadrage](./Document-de-cadrage)
