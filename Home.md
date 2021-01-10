@@ -1,4 +1,4 @@
-Notre projet permet de faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux.
+Notre projet permet de faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux.  
 [Démo](https://asolayman.github.io/dataviz-world-ressources/)
 
 # Esquisses
