@@ -11,13 +11,8 @@ Notre projet permet de faire du storytelling avec des slides plus ou moins inter
 [Autre visualisation](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse3.png) répétable autant de fois que c'est utile avec les visualisations pertinentes.
 
 # Données
-Disponibles sur les sites :
-- ~~[Site 1](https://ourworldindata.org/)~~
-- ~~[Site 2](http://www.fao.org/faostat/en/#data)~~
-- [Minerals UK](https://www2.bgs.ac.uk/mineralsuk/statistics/wms.cfc?method=searchWMS)
-- [911metallurgist](https://www.911metallurgist.com/blog/wp-content/uploads/2017/01/Chemical-Analysis-of-an-iPhone-6-by-911Metallurgist.pdf)
-- [Recycling critical raw materials from waste electronic equipment](https://www.oeko.de/oekodoc/1375/2012-010-en.pdf)
-- [USGC](https://pubs.usgs.gov/periodicals/mcs2020/)
+Les liens vers toutes nos données sont accessibles sur la page
+[Sources](./Sources) 
 
 ## Documents
 - [Document de cadrage](./Document-de-cadrage)
