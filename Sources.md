@@ -1,1 +1,4 @@
-WIP
+- [Minerals UK](https://www2.bgs.ac.uk/mineralsuk/statistics/wms.cfc?method=searchWMS)
+- [911metallurgist](https://www.911metallurgist.com/blog/wp-content/uploads/2017/01/Chemical-Analysis-of-an-iPhone-6-by-911Metallurgist.pdf)
+- [Recycling critical raw materials from waste electronic equipment](https://www.oeko.de/oekodoc/1375/2012-010-en.pdf)
+- [USGC](https://pubs.usgs.gov/periodicals/mcs2020/)
