@@ -14,6 +14,6 @@ Notre projet permet de faire du storytelling avec des slides plus ou moins inter
 Les liens vers toutes nos données sont accessibles sur la page
 [Sources](./Sources) 
 
-## Documents
+# Documents
 - [Document de cadrage](./Document-de-cadrage)
 - [Document de suivi](./Document-de-suivi)
