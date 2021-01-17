@@ -1,14 +1,5 @@
-Notre projet permet de faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux.  
-[Démo](https://asolayman.github.io/DataViz-World-ressources/)
-
-# Esquisses
-[Page d'accueil](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse1.png) pour la sélection du type de ressource naturelle.
-
-[Carte avec curseur sur le temps](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse2.png) pour suivre l'évolution des quantités d'une ressource.
-
-[Mini-jeu](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse4.png) pour tester les connaissances, démonter des a priori faux.
-
-[Autre visualisation](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse3.png) répétable autant de fois que c'est utile avec les visualisations pertinentes.
+# Site
+Pour accéder à notre site [cliquez ici](https://asolayman.github.io/DataViz-World-ressources/).
 
 # Données
 Les liens vers toutes nos données sont accessibles sur la page
