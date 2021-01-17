@@ -1,9 +1,10 @@
 ## Addendum
-Initialement notre projet devait faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux. Mais suite à la peer-review du présent document de cadrage nous avons beaucoup changé notre projet.
+Initialement notre projet devait faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux. Mais suite à la peer-review du présent document de cadrage, nous avons beaucoup changé notre projet.
 
-La critique étant que nous voulions traiter d'un trop grand nombre de ressources naturelles, nous avons décidé de nous concentrer sur un sous ensemble des ressources naturelles, cependant nous hésitions entre la nourriture et les minéraux. Après discussion avec notre enseignant, il nous a confié qu'un groupe traité déjà de la nourriture, et que personne ne traitait des minéraux.
+La critique étant que nous voulions traiter d'un trop grand nombre de ressources naturelles, nous avons décidé de nous concentrer sur un sous-ensemble des ressources naturelles, cependant nous hésitions entre la nourriture et les minéraux. Après discussion avec notre enseignant, il nous a confié qu'un groupe traité déjà de la nourriture, et que personne ne traitait des minéraux.
 
-Nous avons donc brainstormé sur ce sujet, ce qui nous a amenez à nous rendre compte que nous avions tous des a priori sur les réserves et la vitesse de production des différents minéraux, mais que le manque de sources, données, et visualisations, nous empêchait de transformer ces a priori en faits et connaissances. C'est donc par scepticisme que nous avons choisi ce nouveau sujet, et dans le but de visualiser ce qu'il en est réellement des réserves. Pour ce faire, notre projet consiste donc maintenant en un _Scroll Website_ ayant pour but de faire du storytelling sur l'extraction des minéraux. 
+Nous avons donc brainstormé sur ce sujet, ce qui nous a amenés à nous rendre compte que nous avions tous des a priori sur les réserves et la vitesse de production des différents minéraux, mais que le manque de sources, données, et visualisations, nous empêchait de transformer ces a priori en faits et connaissances. C'est donc par scepticisme que nous avons choisi ce nouveau sujet, et dans le but de visualiser ce qu'il en est réellement des réserves. Pour ce faire, notre projet consiste donc maintenant en un _Scroll Website_ ayant pour but de faire du storytelling sur l'extraction des minéraux. 
+
 
 
 
