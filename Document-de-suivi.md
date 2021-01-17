@@ -78,3 +78,6 @@ Ne pouvant pas générer de CSV contenant toutes les données que nous recherchi
 
 ![diagramme en barre](https://github.com/asolayman/DataViz-World-ressources/blob/main/images/diagramme_barres.PNG)
 
+### 13/01/2021 -> 20/01/2021
+- Correction des todos
+
