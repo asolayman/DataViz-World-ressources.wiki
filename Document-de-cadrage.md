@@ -1,4 +1,4 @@
-# Addendum
+## Addendum
 Initialement notre projet devait faire du storytelling avec des slides plus ou moins interactives, voir proposer des mini-jeux. Mais suite à la peer-review du présent document de cadrage nous avons beaucoup changé notre projet.
 
 La critique étant que nous voulions traiter d'un trop grand nombre de ressources naturelles, nous avons décidé de nous concentrer sur un sous ensemble des ressources naturelles, cependant nous hésitions entre la nourriture et les minéraux. Après discussion avec notre enseignant, il nous a confié qu'un groupe traité déjà de la nourriture, et que personne ne traitait des minéraux.
@@ -79,7 +79,7 @@ Voici nos rôles:
 
 
 
-# Esquisses
+## Esquisses
 [Page d'accueil](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse1.png) pour la sélection du type de ressource naturelle.
 
 [Carte avec curseur sur le temps](https://github.com/asolayman/DataViz-World-ressources/blob/main/esquisses/esquisse2.png) pour suivre l'évolution des quantités d'une ressource.
