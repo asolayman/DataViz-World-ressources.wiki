@@ -69,6 +69,10 @@ Ne pouvant pas générer de CSV contenant toutes les données que nous recherchi
 
 - Correction des données
 
+- Ajout du linechart
+
+![linechart](https://github.com/asolayman/DataViz-World-ressources/blob/main/images/linechart.png.PNG)
+
 ### 12/01/2021
 - Ajout et correction du diagramme en barre
 
