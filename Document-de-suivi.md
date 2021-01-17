@@ -71,7 +71,7 @@ Ne pouvant pas générer de CSV contenant toutes les données que nous recherchi
 
 - Ajout du linechart
 
-![linechart](https://github.com/asolayman/DataViz-World-ressources/blob/main/images/linechart.png.PNG)
+![linechart](https://github.com/asolayman/DataViz-World-ressources/blob/main/images/linechart.png)
 
 ### 12/01/2021
 - Ajout et correction du diagramme en barre
